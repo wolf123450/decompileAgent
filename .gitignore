@@ -1,0 +1,10 @@
+node_modules/
+dist/
+build/
+out/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+mcp-servers/*/node_modules/
+workspaces/*/node_modules/
