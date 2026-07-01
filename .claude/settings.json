@@ -1,0 +1,71 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "D:\\Projects\\decompileAgent\\workspaces",
+        "D:\\Projects\\decompileAgent\\knowledge"
+      ]
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory"
+      ]
+    },
+    "sqlite": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-sqlite",
+        "--db-path",
+        "D:\\Projects\\decompileAgent\\knowledge\\knowledge.db"
+      ]
+    },
+    "git": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-server-git",
+        "--repository",
+        "D:\\Projects\\decompileAgent"
+      ]
+    },
+    "game-tools": {
+      "command": "node",
+      "args": [
+        "D:\\Projects\\decompileAgent\\mcp-servers\\game-tools-mcp\\dist\\index.js"
+      ],
+      "env": {
+        "GHIDRA_HOME": "C:\\Tools\\ghidra",
+        "WORKSPACE_ROOT": "D:\\Projects\\decompileAgent\\workspaces",
+        "TOOLS_ROOT": "C:\\Tools"
+      }
+    },
+    "knowledge": {
+      "command": "node",
+      "args": [
+        "D:\\Projects\\decompileAgent\\mcp-servers\\knowledge-mcp\\dist\\index.js"
+      ],
+      "env": {
+        "KNOWLEDGE_DB": "D:\\Projects\\decompileAgent\\knowledge\\knowledge.db"
+      }
+    }
+  },
+  "permissions": {
+    "allow": [
+      "Bash(python*)",
+      "Bash(python3*)",
+      "Bash(dotnet*)",
+      "Bash(ilspycmd*)",
+      "Bash(node*)",
+      "Bash(npm*)",
+      "Bash(git*)",
+      "Bash(r2*)",
+      "Bash(powershell*)"
+    ]
+  }
+}
